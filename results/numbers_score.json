@@ -1,0 +1,45 @@
+{
+ "runs": 80,
+ "inputs": 7770,
+ "checked": 154,
+ "mean": {
+  "n": 9054.812,
+  "acc": 0.803,
+  "tests": 3.325,
+  "size": 1.936,
+  "r0": 17.96,
+  "boot": 63.591,
+  "ex": 91.058,
+  "ex5": 81.74,
+  "csize_tree": 1.922,
+  "csize": 2.651,
+  "cboot_single": 65.182,
+  "cboot_pad": 75.071,
+  "cboot": 79.616
+ },
+ "against_single": {
+  "diff": 14.4,
+  "better": 14,
+  "worse": 0,
+  "p": 0.00098
+ },
+ "against_pad": {
+  "diff": 4.5,
+  "better": 13,
+  "worse": 1,
+  "p": 0.0019
+ },
+ "spearman": {
+  "splits": 66,
+  "radius": 0.47,
+  "size": 0.06
+ },
+ "lost": {
+  "radius0": 42.4,
+  "radius_pos": 34.1
+ },
+ "r0_range": [
+  0.0,
+  73.80000000000001
+ ]
+}

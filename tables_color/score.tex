@@ -1,0 +1,29 @@
+{\tabstyle
+\begin{tabular}{lrrrrrrrrrrrr}
+\toprule
+\rowcolor{tabhead}& & & & \multicolumn{3}{c}{Deployed scorecard's, all inputs} & \multicolumn{6}{c}{Inputs with a certificate at $\Delta=0.25\%$}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-13}
+\rowcolor{tabhead}& & & & & & & share & \multicolumn{2}{c}{size} & \multicolumn{3}{c}{valid after bootstrap (\%)}\\
+\cmidrule(lr){9-10}\cmidrule(lr){11-13}
+\rowcolor{tabhead}Data & rows & acc. & tests & size & $r{=}0$ (\%) & valid (\%) & (\%) & own & certified & own & padded & certified\\
+\midrule
+Heart & 216 & 0.830 & 4.0 & 2.2 & 16 & 35 & 96 & 2.2 & 2.5 & 35 & \best{41} & 39\\
+\rowcolor{tabzebra}Liver & 466 & 0.660 & 4.0 & 1.8 & 1 & 27 & 86 & 1.7 & 2.2 & 29 & 39 & \best{42}\\
+Breast & 559 & 0.931 & 3.2 & 2.0 & 52 & 32 & 91 & 2.0 & 3.8 & 33 & 68 & \best{74}\\
+\rowcolor{tabzebra}Blood donation & 598 & 0.773 & 4.0 & 2.1 & 74 & 89 & 94 & 2.1 & 2.4 & 91 & 93 & \best{96}\\
+Diabetes & 614 & 0.736 & 4.0 & 2.1 & 0 & 49 & 92 & 2.1 & 2.1 & 51 & 53 & \best{55}\\
+\rowcolor{tabzebra}Tic-tac-toe & 766 & 0.751 & 4.0 & 2.1 & 17 & 55 & 87 & 2.1 & 2.4 & 56 & 58 & \best{63}\\
+German credit & 800 & 0.716 & 4.0 & 2.2 & 0 & 40 & 86 & 2.1 & 3.3 & 43 & 58 & \best{64}\\
+\rowcolor{tabzebra}Spambase & 3{,}680 & 0.890 & 4.0 & 2.6 & 11 & 74 & 96 & 2.5 & 2.8 & 74 & 78 & \best{80}\\
+Churn & 4{,}000 & 0.888 & 3.8 & 1.8 & 63 & 68 & 90 & 1.8 & 3.4 & 69 & 93 & \best{96}\\
+\rowcolor{tabzebra}COMPAS & 4{,}222 & 0.654 & 2.0 & 1.5 & 0 & 71 & 90 & 1.5 & 1.7 & 75 & 76 & \best{77}\\
+Mushroom & 6{,}499 & 0.974 & 4.0 & 2.3 & 40 & 72 & 99 & 2.3 & 4.4 & 72 & 85 & \best{100}\\
+\rowcolor{tabzebra}HELOC & 8{,}000 & 0.690 & 2.4 & 1.6 & 0 & 50 & 76 & 1.5 & 2.9 & 53 & 85 & \best{94}\\
+Magic & 15{,}216 & 0.804 & 3.8 & 1.9 & 14 & 67 & 81 & 1.8 & 2.8 & 71 & 79 & \best{95}\\
+\rowcolor{tabzebra}Credit default & 24{,}000 & 0.818 & 1.0 & 1.0 & 0 & 100 & 100 & 1.0 & 1.0 & 100 & 100 & 100\\
+Bank marketing & 36{,}168 & 0.897 & 2.0 & 1.9 & 0 & 99 & 96 & 2.0 & 2.0 & 100 & 100 & 100\\
+\rowcolor{tabzebra}Adult & 39{,}073 & 0.843 & 3.0 & 1.9 & 0 & 90 & 96 & 2.0 & 2.8 & 90 & 95 & \best{100}\\
+\midrule
+Mean &  & 0.803 & 3.3 & 1.9 & 18 & 64 & 91 & 1.9 & 2.7 & 65 & 75 & \best{80}\\
+\bottomrule
+\end{tabular}}%

@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrrr}\toprule & & radius & certi- & sup- & \multicolumn{6}{c}{Still valid after retraining (\%)}\\\cmidrule(lr){6-11} Explanation & size & (\% rows) & fied (\%) & port (\%) & reorder & $-1\%$ & $-5\%$ & $-10\%$ & bootstrap & CART\\\midrule \multicolumn{11}{l}{\emph{Inputs that have a certificate at $\Delta=0.25\%$}}\\ Smallest for the deployed tree & 2.02 & 0.23 & 41 & 73 & 89 & 97 & 89 & 84 & 64 & 49 \\
+Same length, best radius & 2.02 & 0.25 & 45 & 76 & 91 & 97 & 90 & 85 & 65 & 50 \\
+SHAP, top features & 2.81 & 0.23 & 41 & 71 & 82 & 85 & 82 & 79 & 65 & 53 \\
+Anchors, precision 0.95 & 1.74 & 0.17 & 30 & -- & 56 & 58 & 57 & 58 & 43 & -- \\
+Valid for 10 sampled trees & 2.75 & 0.38 & 79 & 99 & 99 & 98 & 95 & 92 & 77 & 68 \\
+Valid for 100 sampled trees & 2.91 & 0.42 & 92 & 100 & 100 & 99 & 97 & 94 & 79 & 70 \\
+Deployed tree's, padded & 2.99 & 0.30 & 56 & 84 & 95 & 99 & 94 & 91 & 76 & 66 \\
+Certified, $\Delta=0$ & 2.30 & 0.30 & 51 & 83 & 100 & 98 & 93 & 88 & 68 & 54 \\
+Certified, $\Delta=0.25\%$ & 2.99 & 0.44 & 100 & 100 & 100 & 99 & 97 & 94 & 80 & 72 \\\midrule \multicolumn{11}{l}{\emph{Inputs that have a certificate at $\Delta=0.5\%$}}\\ Smallest for the deployed tree & 1.99 & 0.23 & 11 & 73 & 89 & 97 & 90 & 85 & 64 & 50 \\
+Deployed tree's, padded & 4.80 & 0.39 & 24 & 91 & 97 & 99 & 97 & 96 & 86 & 77 \\
+Certified, $\Delta=0.5\%$ & 4.80 & 0.66 & 100 & 100 & 100 & 100 & 100 & 99 & 91 & 84 \\\bottomrule\end{tabular}

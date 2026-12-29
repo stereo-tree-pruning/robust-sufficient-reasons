@@ -1,0 +1,159 @@
+{
+ "inputs": 14035,
+ "certified": 12356,
+ "mean": {
+  "n": 9054.812,
+  "all_size": 2.992,
+  "data_size": 2.158,
+  "zero": 45.201,
+  "refuted": 10.337,
+  "held": 710.875
+ },
+ "above_10000": {
+  "n": 28614.25,
+  "all_size": 2.095,
+  "data_size": 1.962,
+  "zero": 9.457,
+  "refuted": 0.641,
+  "held": 2687.25
+ },
+ "below_1000": {
+  "n": 574.143,
+  "all_size": 3.582,
+  "data_size": 2.239,
+  "zero": 73.722,
+  "refuted": 20.203,
+  "held": 7.143
+ },
+ "sets_below_1000": 7,
+ "sets": {
+  "heart": {
+   "n": 216,
+   "all_size": 4.145,
+   "data_size": 2.291,
+   "zero": 92.727,
+   "refuted": 28.636,
+   "held": 1.0
+  },
+  "ilpd": {
+   "n": 466,
+   "all_size": 4.503,
+   "data_size": 2.382,
+   "zero": 94.221,
+   "refuted": 25.377,
+   "held": 2.0
+  },
+  "breast": {
+   "n": 559,
+   "all_size": 3.661,
+   "data_size": 1.835,
+   "zero": 86.625,
+   "refuted": 35.459,
+   "held": 10.0
+  },
+  "blood": {
+   "n": 598,
+   "all_size": 2.139,
+   "data_size": 1.305,
+   "zero": 62.283,
+   "refuted": 5.925,
+   "held": 23.0
+  },
+  "diabetes": {
+   "n": 614,
+   "all_size": 3.511,
+   "data_size": 2.225,
+   "zero": 66.839,
+   "refuted": 15.371,
+   "held": 3.0
+  },
+  "tictactoe": {
+   "n": 766,
+   "all_size": 3.363,
+   "data_size": 3.167,
+   "zero": 36.32,
+   "refuted": 12.545,
+   "held": 7.0
+  },
+  "german": {
+   "n": 800,
+   "all_size": 3.75,
+   "data_size": 2.47,
+   "zero": 77.035,
+   "refuted": 18.104,
+   "held": 4.0
+  },
+  "spambase": {
+   "n": 3680,
+   "all_size": 3.563,
+   "data_size": 2.95,
+   "zero": 38.955,
+   "refuted": 10.773,
+   "held": 44.0
+  },
+  "churn": {
+   "n": 4000,
+   "all_size": 4.316,
+   "data_size": 3.026,
+   "zero": 75.0,
+   "refuted": 8.371,
+   "held": 74.0
+  },
+  "compas": {
+   "n": 4222,
+   "all_size": 1.787,
+   "data_size": 1.747,
+   "zero": 0.846,
+   "refuted": 0.0,
+   "held": 17.0
+  },
+  "mushroom": {
+   "n": 6499,
+   "all_size": 2.776,
+   "data_size": 1.416,
+   "zero": 53.024,
+   "refuted": 1.008,
+   "held": 321.0
+  },
+  "heloc": {
+   "n": 8000,
+   "all_size": 1.979,
+   "data_size": 1.872,
+   "zero": 1.509,
+   "refuted": 1.258,
+   "held": 119.0
+  },
+  "magic": {
+   "n": 15216,
+   "all_size": 3.123,
+   "data_size": 2.596,
+   "zero": 16.117,
+   "refuted": 0.366,
+   "held": 151.0
+  },
+  "credit": {
+   "n": 24000,
+   "all_size": 1.0,
+   "data_size": 1.0,
+   "zero": 0.0,
+   "refuted": 0.0,
+   "held": 4629.0
+  },
+  "bank": {
+   "n": 36168,
+   "all_size": 2.0,
+   "data_size": 2.0,
+   "zero": 19.038,
+   "refuted": 2.197,
+   "held": 855.0
+  },
+  "adult": {
+   "n": 39073,
+   "all_size": 2.255,
+   "data_size": 2.253,
+   "zero": 2.675,
+   "refuted": 0.0,
+   "held": 5114.0
+  }
+ }
+}

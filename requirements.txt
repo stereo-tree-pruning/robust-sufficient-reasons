@@ -1,0 +1,9 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.10
+psutil>=5.9            # only for the scaling experiments
+# baselines, only for exp_anchor.py and exp_praxis.py
+# anchor-exp==0.0.2.0
+# tree-praxis==0.0.30

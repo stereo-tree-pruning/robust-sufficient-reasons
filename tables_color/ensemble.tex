@@ -1,0 +1,28 @@
+{\tabstyle
+\begin{tabular}{lrrrrrr}
+\toprule
+\rowcolor{tabhead}& & radius & certi- & \multicolumn{3}{c}{still valid (\%)}\\
+\cmidrule(lr){5-7}
+\rowcolor{tabhead}explanation & size & (\% rows) & fied (\%) & $-5\%$ & bootstrap & CART\\
+\midrule
+\rowcolor{tabref}\multicolumn{7}{l}{\emph{Inputs with an explanation valid for 5 bootstrap trees (11,542 inputs)}}\\
+Valid for 5 bootstrap trees & 3.20 & 0.35 & 65 & 97 & 86 & \best{72}\\
+\rowcolor{tabours}Same length, largest radius & 3.19 & \best{0.42} & \best{77} & \best{98} & 86 & 71\\
+\midrule
+\rowcolor{tabref}\multicolumn{7}{l}{\emph{Inputs with an explanation valid for 10 bootstrap trees (10,791 inputs)}}\\
+Valid for 10 bootstrap trees & 3.60 & 0.42 & 77 & 99 & \best{92} & \best{80}\\
+\rowcolor{tabours}Same length, largest radius & 3.60 & \best{0.49} & \best{84} & 99 & 91 & 78\\
+\midrule
+\rowcolor{tabref}\multicolumn{7}{l}{\emph{Inputs with an explanation valid for 25 bootstrap trees (10,058 inputs)}}\\
+Valid for 25 bootstrap trees & 4.08 & 0.50 & 86 & 100 & \best{97} & \best{86}\\
+\rowcolor{tabours}Same length, largest radius & 4.07 & \best{0.57} & \best{89} & 100 & 96 & 84\\
+\midrule
+\rowcolor{tabref}\multicolumn{7}{l}{\emph{Inputs with both explanations, slack $0.5\%$ (9,938 inputs)}}\\
+Valid for 10 bootstrap trees & 3.58 & 0.43 & 80 & 99 & 92 & 80\\
+\rowcolor{tabours}Certified, $\Delta=0.5\%$ & 4.78 & \best{0.66} & \best{100} & \best{100} & \best{93} & \best{86}\\
+\midrule
+\rowcolor{tabref}\multicolumn{7}{l}{\emph{Inputs with both explanations, slack $0.25\%$ (10,598 inputs)}}\\
+Valid for 10 bootstrap trees & 3.59 & 0.42 & 79 & \best{99} & \best{92} & \best{80}\\
+\rowcolor{tabours}Certified, $\Delta=0.25\%$ & 2.95 & \best{0.44} & \best{100} & 98 & 82 & 74\\
+\bottomrule
+\end{tabular}}%

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.aux
+*.log
+!results/**/*.log
+*.synctex.gz
+/data/
+src/rx.dll
+src/rx.lib
+src/rx.exp
+src/rx.obj
+src/librx.so

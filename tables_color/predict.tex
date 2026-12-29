@@ -1,0 +1,21 @@
+{\tabstyle
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\rowcolor{tabhead}& reordered & 10\% deleted & bootstrap & CART\\
+\midrule
+\rowcolor{tabref}\multicolumn{5}{@{}l}{\emph{area under the ROC curve ($p$ against the radius)}}\\
+\rowcolor{tabours}radius & \best{.97} & \best{.78} & \best{.77} & \best{.68}\\
+\rowcolor{tabzebra}margin of the leaf & .53 ($<$.01) & .56 (.02) & .49 ($<$.01) & .63 (.50)\\
+rows in the leaf & .53 ($<$.01) & .54 (.02) & .49 ($<$.01) & .63 (.65)\\
+\rowcolor{tabzebra}purity of the leaf & .43 ($<$.01) & .57 (.06) & .52 (.08) & .61 (.57)\\
+shortness & .48 ($<$.01) & .45 ($<$.01) & .43 (.03) & .34 ($<$.01)\\
+\rowcolor{tabzebra}data sets & 11 & 13 & 9 & 9\\
+\midrule
+\rowcolor{tabref}\multicolumn{5}{@{}l}{\emph{still valid (\%), by radius in \% of the rows}}\\
+0 & 58 & 65 & 44 & 28\\
+\rowcolor{tabzebra}up to 0.1 & 100 & 73 & 57 & 41\\
+0.1 to 0.25 & 100 & 85 & 65 & 43\\
+\rowcolor{tabzebra}0.25 to 0.5 & 100 & 91 & 72 & 58\\
+above 0.5 & 100 & 99 & 78 & 64\\
+\bottomrule
+\end{tabular}}%
